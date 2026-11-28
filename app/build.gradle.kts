@@ -20,7 +20,7 @@ ksp {
 
 android {
     namespace = "com.novastream.app"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.novastream.app"
